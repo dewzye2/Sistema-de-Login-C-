@@ -1,0 +1,17 @@
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\bin\Debug\net8.0-windows\SistemaLogin.exe
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\bin\Debug\net8.0-windows\SistemaLogin.deps.json
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\bin\Debug\net8.0-windows\SistemaLogin.runtimeconfig.json
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\bin\Debug\net8.0-windows\SistemaLogin.dll
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\bin\Debug\net8.0-windows\SistemaLogin.pdb
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\obj\Debug\net8.0-windows\SistemaLogin.Form1.resources
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\obj\Debug\net8.0-windows\SistemaLogin.csproj.GenerateResource.cache
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\obj\Debug\net8.0-windows\SistemaLogin.GeneratedMSBuildEditorConfig.editorconfig
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\obj\Debug\net8.0-windows\SistemaLogin.AssemblyInfoInputs.cache
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\obj\Debug\net8.0-windows\SistemaLogin.AssemblyInfo.cs
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\obj\Debug\net8.0-windows\SistemaLogin.csproj.CoreCompileInputs.cache
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\obj\Debug\net8.0-windows\SistemaLogin.dll
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\obj\Debug\net8.0-windows\refint\SistemaLogin.dll
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\obj\Debug\net8.0-windows\SistemaLogin.pdb
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\obj\Debug\net8.0-windows\SistemaLogin.genruntimeconfig.cache
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\obj\Debug\net8.0-windows\ref\SistemaLogin.dll
+G:\DZ DEVELOPER\00 CUIRSOS\C# COMPLETO E PROFISSIONAL\C# Files\SistemaLogin\SistemaLogin\SistemaLogin\obj\Debug\net8.0-windows\SistemaLogin.FormLogin.resources
